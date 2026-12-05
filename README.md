@@ -101,6 +101,7 @@ quantified roughly as follows:
 * [Learn Pandas](https://bitbucket.org/hrojas/learn-pandas)
 * [Pandas practice website](https://pandaspractice.com/)
 * [Bamboo Weekly](https://www.bambooweekly.com/about/) - weekly practice exercises using real-world data, with detailed solutions and downloadable notebooks
+* [Why blank-looking CSV lines change a pandas row count](https://kit.chcbz.net/collections/commerce/csv-blank-records-pandas.html) - a reproducible fixture comparing `read_csv` row counts and missing-value counts with `skip_blank_lines` and `keep_default_na`.
 
 
 ### (1.4) :blue_book: Books / papers
