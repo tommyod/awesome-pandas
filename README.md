@@ -101,6 +101,7 @@ quantified roughly as follows:
 * [Learn Pandas](https://bitbucket.org/hrojas/learn-pandas)
 * [Pandas practice website](https://pandaspractice.com/)
 * [Bamboo Weekly](https://www.bambooweekly.com/about/) - weekly practice exercises using real-world data, with detailed solutions and downloadable notebooks
+* [Fix duplicate pivot keys after pandas concat](https://gist.github.com/israeldi/a4fd5c1052c1b46e00d90e162453819f) - Runnable pandas exercise comparing aggregated and shipment-level pivot tables on six fictional records.
 
 
 ### (1.4) :blue_book: Books / papers
