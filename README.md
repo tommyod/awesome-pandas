@@ -101,6 +101,7 @@ quantified roughly as follows:
 * [Learn Pandas](https://bitbucket.org/hrojas/learn-pandas)
 * [Pandas practice website](https://pandaspractice.com/)
 * [Bamboo Weekly](https://www.bambooweekly.com/about/) - weekly practice exercises using real-world data, with detailed solutions and downloadable notebooks
+* [QueryLab](https://querylab.app/practice/pd-01) - In-browser interactive pandas practice with runnable exercises and instant feedback
 
 
 ### (1.4) :blue_book: Books / papers
